@@ -1,0 +1,415 @@
+/* =========================================
+   WORKSPACE 3.0
+========================================= */
+
+.workspace{
+
+    padding:100px 0;
+
+    background:#f8fbff;
+
+}
+
+.workspace .section-title{
+
+    text-align:center;
+
+    margin-bottom:60px;
+
+}
+
+.workspace .section-title h2{
+
+    font-size:42px;
+
+    font-weight:700;
+
+    color:#111827;
+
+    margin-bottom:15px;
+
+}
+
+.workspace .section-title p{
+
+    max-width:650px;
+
+    margin:auto;
+
+    color:#6b7280;
+
+    line-height:1.8;
+
+}
+
+/* GRID */
+
+.workspace-grid{
+
+    display:grid;
+
+    grid-template-columns:380px 1fr;
+
+    gap:40px;
+
+    align-items:start;
+
+}
+
+/* LEFT PANEL */
+
+.workspace-left{
+
+    display:flex;
+
+    flex-direction:column;
+
+    gap:25px;
+
+}
+
+/* UPLOAD CARD */
+
+.upload-card{
+
+    background:#fff;
+
+    border-radius:25px;
+
+    padding:35px;
+
+    text-align:center;
+
+    box-shadow:0 20px 60px rgba(0,0,0,.08);
+
+    transition:.35s;
+
+}
+
+.upload-card:hover{
+
+    transform:translateY(-6px);
+
+}
+
+.upload-icon{
+
+    width:90px;
+
+    height:90px;
+
+    margin:auto;
+
+    border-radius:50%;
+
+    background:#eef5ff;
+
+    display:flex;
+
+    align-items:center;
+
+    justify-content:center;
+
+    font-size:42px;
+
+    margin-bottom:20px;
+
+}
+
+.upload-card h3{
+
+    font-size:25px;
+
+    margin-bottom:10px;
+
+    color:#111827;
+
+}
+
+.upload-card p{
+
+    color:#6b7280;
+
+    margin-bottom:25px;
+
+}
+
+/* FILE STATUS */
+
+#previewStatus{
+
+    margin-top:20px;
+
+    font-size:15px;
+
+    color:#2563eb;
+
+    font-weight:600;
+
+}
+/* =========================================
+   WORKSPACE BUTTONS
+========================================= */
+
+.workspace-actions{
+
+    display:flex;
+    flex-direction:column;
+    gap:15px;
+
+}
+
+.workspace-actions .primary-btn,
+.workspace-actions .secondary-btn{
+
+    width:100%;
+    border:none;
+    border-radius:14px;
+    padding:16px;
+    font-size:16px;
+    font-weight:600;
+    cursor:pointer;
+    transition:.3s;
+    text-align:center;
+    text-decoration:none;
+
+}
+
+.workspace-actions .primary-btn{
+
+    background:#2563eb;
+    color:#fff;
+
+}
+
+.workspace-actions .primary-btn:hover{
+
+    background:#1d4ed8;
+    transform:translateY(-2px);
+
+}
+
+.workspace-actions .secondary-btn{
+
+    background:#f3f4f6;
+    color:#111827;
+
+}
+
+.workspace-actions .secondary-btn:hover{
+
+    background:#e5e7eb;
+
+}
+
+/* =========================================
+   AI STATUS
+========================================= */
+
+.ai-status{
+
+    background:#fff;
+    border-radius:18px;
+    padding:18px 22px;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    box-shadow:0 15px 40px rgba(0,0,0,.06);
+
+}
+
+#aiStatus{
+
+    color:#16a34a;
+    font-weight:700;
+
+}
+
+/* =========================================
+   SAMPLE GALLERY
+========================================= */
+
+.sample-gallery{
+
+    background:#fff;
+    padding:25px;
+    border-radius:22px;
+    box-shadow:0 15px 40px rgba(0,0,0,.06);
+
+}
+
+.sample-gallery h4{
+
+    margin-bottom:20px;
+    color:#111827;
+
+}
+
+.sample-tabs{
+
+    display:flex;
+    flex-wrap:wrap;
+    gap:12px;
+
+}
+
+.sample-tabs .tab{
+
+    border:none;
+    border-radius:30px;
+    padding:12px 18px;
+    background:#eef2ff;
+    color:#2563eb;
+    font-weight:600;
+    cursor:pointer;
+    transition:.3s;
+
+}
+
+.sample-tabs .tab:hover{
+
+    background:#2563eb;
+    color:#fff;
+
+}
+
+.sample-tabs .active{
+
+    background:#2563eb;
+    color:#fff;
+
+}
+/* =========================================
+   COMPARE PANEL
+========================================= */
+
+.workspace-right{
+
+    background:#ffffff;
+    border-radius:25px;
+    padding:30px;
+    box-shadow:0 20px 60px rgba(0,0,0,.08);
+
+}
+
+.compare-container{
+
+    position:relative;
+    width:100%;
+    aspect-ratio:16/10;
+    overflow:hidden;
+    border-radius:20px;
+    background:#f3f4f6;
+
+}
+
+/* Before Image */
+
+.compare-before{
+    width:100%;
+    height:100%;
+    object-fit:contain;
+    object-position:center;
+    display:block;
+    background:#ffffff;
+}
+
+/* After Layer */
+.compare-after{
+    position:absolute;
+    top:0;
+    left:0;
+    width:50%;
+    height:100%;
+    overflow:hidden;
+    background:#ffffff;
+}
+
+
+
+/* After Image */
+
+.compare-after-img{
+    width:100%;
+    height:100%;
+    object-fit:contain;
+    object-position:center;
+    display:block;
+    background:#ffffff;
+}
+.compare-after{
+
+    background: #ffffff;
+
+}
+/* Divider */
+
+.divider{
+
+    position: absolute;
+
+    top: 0;
+
+    left: 50%;
+
+    width: 2px;
+
+    height: 100%;
+
+    background: transparent;
+
+    transform: translateX(-50%);
+
+    pointer-events: none;
+
+}
+
+/* Labels */
+
+.label{
+
+    position: absolute;
+
+    top: 18px;
+
+    padding: 8px 16px;
+
+    background: rgba(17,24,39,.75);
+
+    color: #fff;
+
+    border-radius: 30px;
+
+    font-size: 14px;
+
+    font-weight: 600;
+
+}
+
+.before-label{
+
+    left: 18px;
+
+}
+
+.after-label{
+
+    right: 18px;
+
+}
+
+/* Slider */
+
+#compareSlider{
+
+    position:absolute;
+
+    left:0;
+
+    bottom:20px;
+
+    width:100%;
+
+    cursor:pointer;
+
+}
