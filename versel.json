@@ -1,15 +1,8 @@
 {
   "version": 2,
-
-  "functions": {
-    "ai/app.py": {
-      "runtime": "@vercel/python"
-    }
-  },
-
   "builds": [
     {
-      "src": "ai/app.py",
+      "src": "api/app.py",
       "use": "@vercel/python"
     },
     {
@@ -17,11 +10,10 @@
       "use": "@vercel/static"
     }
   ],
-
   "routes": [
     {
       "src": "/remove",
-      "dest": "ai/app.py"
+      "dest": "api/app.py"
     },
     {
       "src": "/(.*)",
