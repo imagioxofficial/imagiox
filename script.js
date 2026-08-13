@@ -1,68 +1,4 @@
-// =====================================
-// IMAGIOX HERO
-// =====================================
-let animationRunning = true;
-console.log("Imagiox Loaded");
 
-
-// Hero Images
-const heroImages = [
-
-    {
-        src: "images/before.jpg",
-        label: "Before"
-    },
-
-    {
-        src: "images/after.png",
-        label: "After"
-    }
-
-];
-
-let heroIndex = 0;
-
-// Change Preview Image
-
-function changeHeroImage() {
-
-    heroImage.style.opacity = "0";
-
-    setTimeout(() => {
-
-        heroIndex++;
-
-        if (heroIndex >= heroImages.length) {
-
-            heroIndex = 0;
-
-        }
-
-        heroImage.src = heroImages[heroIndex].src;
-
-        imageLabel.textContent = heroImages[heroIndex].label;
-
-        heroImage.style.opacity = "1";
-
-    }, 250);
-
-}
-
-// Auto Animation
-
-setInterval(()=>{
-
-    if(animationRunning){
-
-        changeHeroImage();
-
-    }
-
-},3000);
-
-// Manual Click
-
-heroImage.addEventListener("click",changeHeroImage);
 // =========================================
 // FAQ ACCORDION
 // =========================================
@@ -93,3 +29,50 @@ faqQuestions.forEach(question => {
 
 });
 lucide.createIcons();
+/* ===================================
+   Mouse Follow Glow
+=================================== */
+
+const hero = document.querySelector(".hero");
+const mouseGlow = document.querySelector(".mouse-glow");
+
+if (hero && mouseGlow && window.innerWidth > 768) {
+
+    let currentX = 0;
+    let currentY = 0;
+
+    let targetX = 0;
+    let targetY = 0;
+
+    hero.addEventListener("mousemove", (e) => {
+
+        const rect = hero.getBoundingClientRect();
+
+        targetX = e.clientX - rect.left;
+        targetY = e.clientY - rect.top;
+
+        mouseGlow.style.opacity = "1";
+
+    });
+
+    hero.addEventListener("mouseleave", () => {
+
+        mouseGlow.style.opacity = "0";
+
+    });
+
+    function animateGlow(){
+
+        currentX += (targetX - currentX) * 0.08;
+        currentY += (targetY - currentY) * 0.08;
+
+        mouseGlow.style.left = currentX + "px";
+        mouseGlow.style.top = currentY + "px";
+
+        requestAnimationFrame(animateGlow);
+
+    }
+
+    animateGlow();
+
+}

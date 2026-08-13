@@ -2,91 +2,56 @@
 <html lang="en">
 
 <head>
+
     <meta charset="UTF-8">
+
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>404 - Page Not Found | Imagiox</title>
 
-    <link rel="icon" href="images/favicon.png">
+    <title>Page Not Found | Imagiox</title>
+
+    <meta
+        name="description"
+        content="The page you're looking for could not be found. Return to Imagiox and explore our online image tools."
+    >
+
+    <meta name="robots" content="noindex, follow">
+
     <link rel="stylesheet" href="style.css">
-
-    <style>
-
-        body{
-            margin:0;
-            font-family:Inter,sans-serif;
-            background:#f5f7fb;
-            display:flex;
-            justify-content:center;
-            align-items:center;
-            height:100vh;
-        }
-
-        .box{
-
-            text-align:center;
-            background:#fff;
-            padding:50px;
-            border-radius:20px;
-            box-shadow:0 10px 35px rgba(0,0,0,.08);
-
-        }
-
-        h1{
-
-            font-size:90px;
-            color:#4f46e5;
-            margin:0;
-
-        }
-
-        h2{
-
-            margin-top:10px;
-
-        }
-
-        p{
-
-            color:#666;
-
-        }
-
-        a{
-
-            display:inline-block;
-            margin-top:25px;
-            background:#4f46e5;
-            color:#fff;
-            padding:14px 30px;
-            text-decoration:none;
-            border-radius:10px;
-            transition:.3s;
-
-        }
-
-        a:hover{
-
-            background:#3730a3;
-
-        }
-
-    </style>
 
 </head>
 
 <body>
 
-<div class="box">
+    <main class="error-page">
 
-<h1>404</h1>
+        <div class="error-container">
 
-<h2>Oops! Page Not Found</h2>
+            <div class="error-code">404</div>
 
-<p>The page you're looking for doesn't exist or has been moved.</p>
+            <span class="error-badge">Oops! Page not found</span>
 
-<a href="index.html">Go Back Home</a>
+            <h1>We can't find that page</h1>
 
-</div>
+            <p>
+                The page you're looking for may have been moved, deleted,
+                or the URL might be incorrect.
+            </p>
+
+            <div class="error-actions">
+
+                <a href="index.html" class="error-primary-btn">
+                    Back to Home
+                </a>
+
+                <a href="index.html#tools" class="error-secondary-btn">
+                    Explore Image Tools
+                </a>
+
+            </div>
+
+        </div>
+
+    </main>
 
 </body>
 
