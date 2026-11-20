@@ -1,0 +1,276 @@
+```html
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Imagiox Blog - Image Editing & Optimization Guides</title>
+
+    <meta name="description" content="Explore helpful guides, tutorials and tips about image compression, resizing, cropping and image optimization with Imagiox.">
+
+    <link rel="canonical" href="https://imagioxofficial.github.io/imagiox/blog/">
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            background: #f8fafc;
+            color: #1e293b;
+            line-height: 1.7;
+        }
+
+        header {
+            background: white;
+            padding: 18px 8%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            border-bottom: 1px solid #e5e7eb;
+        }
+
+        .logo {
+            font-size: 25px;
+            font-weight: bold;
+            color: #6366f1;
+            text-decoration: none;
+        }
+
+        nav a {
+            text-decoration: none;
+            color: #334155;
+            margin-left: 22px;
+            font-weight: 600;
+        }
+
+        nav a:hover {
+            color: #6366f1;
+        }
+
+        .hero {
+            text-align: center;
+            padding: 75px 20px;
+            background: linear-gradient(135deg, #eef2ff, #f5f3ff);
+        }
+
+        .hero h1 {
+            font-size: 42px;
+            margin-bottom: 15px;
+            color: #111827;
+        }
+
+        .hero p {
+            max-width: 650px;
+            margin: auto;
+            color: #64748b;
+            font-size: 17px;
+        }
+
+        .container {
+            max-width: 1100px;
+            margin: 55px auto;
+            padding: 0 20px;
+        }
+
+        .section-title {
+            font-size: 29px;
+            margin-bottom: 25px;
+        }
+
+        .blog-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 25px;
+        }
+
+        .blog-card {
+            background: white;
+            border-radius: 14px;
+            padding: 28px;
+            border: 1px solid #e5e7eb;
+            transition: 0.3s;
+        }
+
+        .blog-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 10px 25px rgba(0,0,0,0.07);
+        }
+
+        .category {
+            color: #6366f1;
+            font-size: 13px;
+            font-weight: bold;
+            text-transform: uppercase;
+        }
+
+        .blog-card h2 {
+            font-size: 21px;
+            margin: 13px 0;
+            line-height: 1.4;
+        }
+
+        .blog-card h2 a {
+            color: #111827;
+            text-decoration: none;
+        }
+
+        .blog-card p {
+            color: #64748b;
+            margin-bottom: 20px;
+        }
+
+        .read-more {
+            color: #6366f1;
+            font-weight: bold;
+            text-decoration: none;
+        }
+
+        .cta {
+            background: #6366f1;
+            color: white;
+            text-align: center;
+            padding: 50px 20px;
+            border-radius: 15px;
+            margin-top: 60px;
+        }
+
+        .cta h2 {
+            font-size: 28px;
+            margin-bottom: 12px;
+        }
+
+        .cta a {
+            display: inline-block;
+            margin-top: 20px;
+            background: white;
+            color: #6366f1;
+            padding: 12px 25px;
+            border-radius: 7px;
+            text-decoration: none;
+            font-weight: bold;
+        }
+
+        footer {
+            margin-top: 60px;
+            background: #111827;
+            color: #cbd5e1;
+            text-align: center;
+            padding: 30px 15px;
+        }
+
+        footer a {
+            color: white;
+            text-decoration: none;
+            margin: 0 10px;
+        }
+
+        @media(max-width: 600px) {
+            header {
+                flex-direction: column;
+                gap: 15px;
+            }
+
+            nav a {
+                margin: 0 7px;
+                font-size: 14px;
+            }
+
+            .hero h1 {
+                font-size: 31px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+<header>
+    <a href="../index.html" class="logo">IMAGIOX</a>
+
+    <nav>
+        <a href="../index.html">Home</a>
+        <a href="./">Blog</a>
+        <a href="../about.html">About</a>
+        <a href="../contact.html">Contact</a>
+    </nav>
+</header>
+
+<section class="hero">
+    <h1>Imagiox Blog</h1>
+
+    <p>
+        Discover helpful guides, practical tutorials and expert
+        tips to compress, resize, convert and optimize your images.
+    </p>
+</section>
+
+<main class="container">
+
+    <h2 class="section-title">Latest Articles</h2>
+
+    <div class="blog-grid">
+
+        <article class="blog-card">
+
+            <span class="category">Image Optimization</span>
+
+            <h2>
+                <a href="articles/compress-images-online-free.html">
+                    How to Compress Images Online for Free Without Losing Quality
+                </a>
+            </h2>
+
+            <p>
+                Learn how image compression works, discover different
+                image formats and find out how to reduce image file
+                sizes while maintaining good visual quality.
+            </p>
+
+            <a class="read-more"
+               href="articles/compress-images-online-free.html">
+                Read Full Article →
+            </a>
+
+        </article>
+
+    </div>
+
+    <section class="cta">
+
+        <h2>Need Free Image Editing Tools?</h2>
+
+        <p>
+            Compress, resize, crop and convert your images
+            with Imagiox.
+        </p>
+
+        <a href="../index.html">
+            Explore Imagiox
+        </a>
+
+    </section>
+
+</main>
+
+<footer>
+
+    <p>© 2026 Imagiox. All Rights Reserved.</p>
+
+    <br>
+
+    <a href="../index.html">Home</a>
+    <a href="../about.html">About</a>
+    <a href="../contact.html">Contact</a>
+    <a href="../privacy.html">Privacy Policy</a>
+    <a href="../terms.html">Terms</a>
+
+</footer>
+
+</body>
+</html>
+```
